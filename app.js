@@ -9,7 +9,7 @@
   var activeCat = 'all';
 
   function apply(){
-    var term = (q.value || '').trim().toLowerCase();
+    var term = (q.value || '').toLowerCase().replace(/\s+/g, '');
     var shown = 0;
     cards.forEach(function(el){
       var okCat = activeCat === 'all' || el.dataset.cat === activeCat;
